@@ -3,6 +3,11 @@
 # Idea 
 This is an app to help students keep track of their tasks: Assignments, group works, and projects.
 
+# Idea Author
+1. Winnie Awino Odoyo
+2. Mary Wangoi Mwangi
+
+
 # Assumption
 Students know the details of their work and need not write all the details about a task again. They just need to be reminded.
 
